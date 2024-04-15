@@ -8,6 +8,8 @@
 
 ### **Javascript uit:**
 
+Om JS uit te zetten op chrome moet je naar het menu gaan van je browser > Settings > Privacy & Security > Content > JavaScript en dan kan je het uitzetten
+
 De dropdowns werken niet, sommige foto's laden niet in met daarbij kleine informatie (voorbeeld was dat de foto van een Big Mac niet was ingeladen en het aantal calorien niet word getoond zonder JS), data/content laadt ook niet in.
 
 <img src="https://github.com/lemuelmgsn/break-the-web/assets/144004180/c82d9bc5-6237-4923-bb83-ac98ba00f5a0" width="600" height="400">
