@@ -22,7 +22,7 @@ De dropdowns werken niet, sommige foto's laden niet in met daarbij kleine inform
 
 ### **Muis/Trackpad:**
 
-De McDonalds site is goed navigeerbaar zonder gebruik van een muis of trackpad. Het tabben werkt goed en loopt op een goede volgorde.
+De McDonalds site is goed navigeerbaar zonder gebruik van een muis of trackpad. Het tabben werkt goed en loopt op een goede volgorde. Daarnaast heeft het een feature dat als je tabt er een optie is dat je naar de "main content" kan skippen/tabben.
 
 ***
 
@@ -42,7 +42,7 @@ Bij de cookies pop-up  was er te weinig contrast.
 
 ### **Ad blockers**
 
-Bij ad blockers werkt de website gewoon goed.
+Met ad blockers werkt de website gewoon goed.
 
 
 
