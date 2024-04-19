@@ -1,7 +1,7 @@
 ### **Performance**
 
-<img src="https://github.com/lemuelmgsn/break-the-web/assets/144004180/e9f5f731-7ab5-46c8-b564-349515326af7" width="600" height="400">
-<img src="https://github.com/lemuelmgsn/break-the-web/assets/144004180/a52c2d81-7c42-4b4b-abe8-c6b56605bd35" width="600" height="400">
+<img src="https://github.com/lemuelmgsn/break-the-web/assets/144004180/e9f5f731-7ab5-46c8-b564-349515326af7" width="900" height="400">
+<img src="https://github.com/lemuelmgsn/break-the-web/assets/144004180/a52c2d81-7c42-4b4b-abe8-c6b56605bd35" width="900" height="400">
 
 ***
 
